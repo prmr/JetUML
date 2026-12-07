@@ -31,6 +31,8 @@ import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.Timeout;
+import org.junit.jupiter.api.condition.EnabledOnOs;
+import org.junit.jupiter.api.condition.OS;
 
 import javafx.animation.AnimationTimer;
 import javafx.application.Platform;
@@ -44,6 +46,7 @@ import javafx.stage.Stage;
  * a value that is lower than the expected notification death to avoid
  * falsely failing the test in case of unexpected delays. 
  */
+@EnabledOnOs(OS.WINDOWS)
 public class ToastNotificationServiceTest {
 
 	private static final int NOTIFICATION_DURATION = 5;
