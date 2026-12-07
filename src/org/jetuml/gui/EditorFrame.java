@@ -247,7 +247,6 @@ public class EditorFrame extends BorderPane implements BooleanPreferenceChangeHa
 						event -> new NotificationTimeDialog(aDialogStage).show()),
 				factory.createMenuItem("view.zoom_in", true, event -> getSelectedDiagramTab().zoomIn()),
 				factory.createMenuItem("view.zoom_out", true, event -> getSelectedDiagramTab().zoomOut()),
-				factory.createMenuItem("view.full_screen", false, event -> aMainStage.setFullScreen(!aMainStage.isFullScreen())),
 				factory.createMenuItem("view.reset_zoom", true, event -> getSelectedDiagramTab().resetZoom())));
 	}
 	
