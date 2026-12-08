@@ -5,7 +5,7 @@
 ![GitHub contributors](https://img.shields.io/github/contributors/prmr/JetUML)
 ![GitHub all releases](https://img.shields.io/github/downloads/prmr/JetUML/total)
 ![GitHub Repo stars](https://img.shields.io/github/stars/prmr/JetUML?style=flat&color=Green)
-[![0 dependencies!](https://0dependencies.dev/0dependencies.svg)](https://0dependencies.dev)
+![No AI](https://www.aihonestybadge.com/badges/no-ai-small.svg)
 
 [Home](./) |
 [Download and Installation](docs/install.md) |
