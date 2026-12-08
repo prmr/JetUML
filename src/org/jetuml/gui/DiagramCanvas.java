@@ -566,11 +566,17 @@ public class DiagramCanvas extends Canvas implements SelectionObserver, BooleanP
 
 	/*
 	 * Move by a delta that will align the result of the move gesture with the
-	 * grid.
+	 * grid. Does nothing if there is nothing in the selection. This is possible through 
+	 * a rare corner case wherein the users modifies the selection while dragging. See issue #594
 	 */
 	private void alignMoveToGrid() {
-		Iterator<Node> selectedNodes = selectedNodes().iterator();
-		Rectangle entireBounds = aDiagramBuilder.renderer().getBoundsIncludingParents(aSelected);
+		
+		if (aSelected.isEmpty()) {
+			return;
+		}
+		
+		Iterator<Node> selectedNodes = selectedNodes().iterator(); // Nodes only, excluding edges from the selection
+		Rectangle entireBounds = aDiagramBuilder.renderer().getBoundsIncludingParents(aSelected); // Including edges
 
 		if (selectedNodes.hasNext()) {
 			// Pick one node in the selection model, arbitrarily

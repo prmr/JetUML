@@ -107,19 +107,19 @@ public class DiagramRendererTest {
 	}
 
 	@Test
-	public void testToPoints_bottomRight() {
+	void testToPoints_bottomRight() {
 		assertEquals(new Point(80, 60), aRenderer.toPoints(NodeCorner.BOTTOM_RIGHT, aNode)[0]);
 		assertEquals(new Point(100, 40), aRenderer.toPoints(NodeCorner.BOTTOM_RIGHT, aNode)[1]);
 	}
 
 	@Test
-	public void testToPoints_topLeft() {
+	void testToPoints_topLeft() {
 		assertEquals(new Point(20, 0), aRenderer.toPoints(NodeCorner.TOP_LEFT, aNode)[0]);
 		assertEquals(new Point(0, 20), aRenderer.toPoints(NodeCorner.TOP_LEFT, aNode)[1]);
 	}
 
 	@Test
-	public void testToPoints_bottomLeft() {
+	void testToPoints_bottomLeft() {
 		assertEquals(new Point(20, 60), aRenderer.toPoints(NodeCorner.BOTTOM_LEFT, aNode)[0]);
 		assertEquals(new Point(0, 40), aRenderer.toPoints(NodeCorner.BOTTOM_LEFT, aNode)[1]);
 	}
