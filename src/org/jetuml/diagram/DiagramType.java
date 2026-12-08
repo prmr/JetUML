@@ -63,6 +63,7 @@ public enum DiagramType {
 					Prototypes.PACKAGE_DESCRIPTION, 
 					Prototypes.NOTE,
 					Prototypes.DEPENDENCY, 
+					Prototypes.BIDEPENDENCY,
 					Prototypes.GENERALIZATION, 
 					Prototypes.REALIZATION,
 					Prototypes.ASSOCIATION,

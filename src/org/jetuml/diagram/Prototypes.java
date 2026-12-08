@@ -30,6 +30,7 @@ import org.jetuml.diagram.edges.AggregationEdge;
 import org.jetuml.diagram.edges.AssociationEdge;
 import org.jetuml.diagram.edges.CallEdge;
 import org.jetuml.diagram.edges.DependencyEdge;
+import org.jetuml.diagram.edges.DependencyEdge.Directionality;
 import org.jetuml.diagram.edges.GeneralizationEdge;
 import org.jetuml.diagram.edges.NoteEdge;
 import org.jetuml.diagram.edges.ObjectCollaborationEdge;
@@ -72,6 +73,7 @@ public final class Prototypes {
 	public static final DiagramElement PACKAGE_DESCRIPTION = create(new PackageDescriptionNode(),
 			"package_description");
 	public static final DiagramElement DEPENDENCY = create(new DependencyEdge(), "dependency");
+	public static final DiagramElement BIDEPENDENCY = createBiDependency();
 	public static final DiagramElement GENERALIZATION = create(new GeneralizationEdge(), "generalization");
 	public static final DiagramElement REALIZATION = create(
 			new GeneralizationEdge(GeneralizationEdge.Type.Implementation), "realization");
@@ -112,6 +114,12 @@ public final class Prototypes {
 	 */
 	public static Prototypes instance() {
 		return INSTANCE;
+	}
+	
+	private static DiagramElement createBiDependency() {
+		DependencyEdge edge = new DependencyEdge();
+		edge.setDirectionality(Directionality.Bidirectional);
+		return create(edge, "bidependency");
 	}
 
 	private static DiagramElement create(DiagramElement pElement, String pKey) {
