@@ -1,5 +1,11 @@
 # Guide for JetUML Developers
 
+[Home](../README.md) |
+[Download and Installation](install.md) |
+[User Guide](user-guide.md) |
+[Guide for Developers](developers.md) |
+[GitHub](https://github.com/prmr/JetUML)
+
 Thanks for considering contributing to the JetUML project. Please consult the [Contributing Guidelines](CONTRIBUTING.md) and [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ### Contents
@@ -10,6 +16,7 @@ Thanks for considering contributing to the JetUML project. Please consult the [C
 * [Packaging the Application](#packaging-the-application)
 * [Copyright Notice](#copyright-notice)
 * [Architecture Description](#architecture-description)
+* [JetUML File Format](#jetuml-file-format)
 
 ## System Requirements
 
@@ -137,3 +144,7 @@ The functional view is split by functional concern.
  * [Node Storage](functional/NodeStorage.md)
  * [Dark Mode](functional/DarkMode.md)
  * [Font Management and Rendering](functional/FontManagement.md)
+
+ ## JetUML File Format
+
+JetUML uses an open file format to store diagram information. Here are the [schemas](schemas.md).

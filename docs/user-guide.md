@@ -1,5 +1,11 @@
 # JetUML User Guide
 
+[Home](../README.md) |
+[Download and Installation](install.md) |
+[User Guide](user-guide.md) |
+[Guide for Developers](developers.md) |
+[GitHub](https://github.com/prmr/JetUML)
+
 For JetUML Version 3.10. Updated 2025-08-28.
 
 * [Main Features](#main-features)
