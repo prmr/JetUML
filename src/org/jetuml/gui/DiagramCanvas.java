@@ -646,6 +646,9 @@ public class DiagramCanvas extends Canvas implements SelectionObserver, BooleanP
 		if (aDragMode == DragMode.DRAG_MOVE && !aSelected.isEmpty()) {
 			// The local variable dragDirection cannot be inlined
 			// because moveSelection changes aLastMousePoint
+			if (aLastMousePoint.equals(mousePoint)) {
+				return; // Can happen in the case of mouse jitter.
+			}
 			Direction dragDirection = Direction.fromLine(aLastMousePoint, mousePoint);
 			moveSelection(mousePoint);
 			aHandler.interactionTo(aDiagramBuilder.renderer().getBoundsNotIncludingParents(aSelected), dragDirection);
