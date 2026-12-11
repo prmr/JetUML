@@ -18,7 +18,8 @@
 		<javafx.maven.plugin.version>0.0.8</javafx.maven.plugin.version>
 		<src.dir>src</src.dir>           <!-- Override default -->
 		<testsrc.dir>test</testsrc.dir>  <!-- Override default -->
-		<!--By default, build only thin JAR (the flag being true skips execution
+		<!--By
+		default, build only thin JAR (the flag being true skips execution
          of shade plugin, responsible for creating a fat jar -->
 		<skip.shade.plugin>true</skip.shade.plugin>
 	</properties>
@@ -52,6 +53,18 @@
 			<groupId>org.junit.jupiter</groupId>
 			<artifactId>junit-jupiter-params</artifactId>
 			<version>5.14.4</version>
+			<scope>test</scope>
+		</dependency>
+		<dependency>
+			<groupId>com.tngtech.archunit</groupId>
+			<artifactId>archunit-junit5</artifactId>
+			<version>1.5.1</version>
+			<scope>test</scope>
+		</dependency>
+		<dependency> <!-- To disable the warning induced by the archunit dependency -->
+			<groupId>org.slf4j</groupId>
+			<artifactId>slf4j-nop</artifactId>
+			<version>2.0.17</version>
 			<scope>test</scope>
 		</dependency>
 	</dependencies>
@@ -219,7 +232,9 @@
 	<!-- Definition of various build profiles, depending on what kind of
 	deliverable is to be generated in the package phase.-->
 	<profiles>
-		<!--Build profile for building thin jar (i.e. without dependencies included). Is activated by default. -->
+		<!--Build
+		profile for building thin jar (i.e. without dependencies included). Is
+		activated by default. -->
 		<profile>
 			<id>thin</id>
 			<activation>
@@ -229,7 +244,9 @@
 			default values at the start of the pom.xml files already serve as
 			default.-->
 		</profile>
-		<!--Build profile for building fat jar (i.e. with dependencies included). To activate, use -Pfat-->
+		<!--Build
+		profile for building fat jar (i.e. with dependencies included). To
+		activate, use -Pfat-->
 		<profile>
 			<id>fat</id>
 			<activation>
