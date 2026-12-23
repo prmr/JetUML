@@ -51,8 +51,9 @@ On Windows, you can use `javaw` instead of `java` to run without linking to the 
 If you used Maven to fetch the dependencies, you can simply run the application and test directly from Eclipse.
 
 * Ensure that the application was built by selecting `Project -> Clean...`.
-* Right-click on the project and select `Run As -> Java Application`. Select `JetUML` from the list. 
-* To run the tests, select `Run As - > JUnit Test`.
+* Right-click on the project and select `Run As -> Java Application`. Select `JetUML` from the list. Alternatively, you can use the file `JetUML.launch` in the project's root folder, which will run the application with preferred settings (such as enabling the assertions).
+* To run the unit tests, use the launch configuration `JetUML Unit Tests.launch` in the project's root folder. This will run only the unit tests in the test package, excluding the architecture compliance tests (see below). Running the tests by selecting the project will result in a massive slowdown due to classpath scanning by ArchUnit: so use the launch configuration instead.
+* To run the architecture compliance tests, select the `org.jetuml.testarch` package, right-click and run JUnit on this target. 
 
 _**MacOs Users**: When you run the application, from the run configuration, make sure the checkbox "Use the -XstartOnFirstThread argument when launching with SWT" is _not_ checked._ 
 
@@ -129,10 +130,9 @@ The following principles guide the development of JetUML:
 
 * **No dependencies:** The application depends on no external libraries. This decision is to minimize the development and evolution cost, minimize the risk of having to do effort-intensive library adaptations, and lower entry barriers for contributors.
 * **Minimalist feature set:** The application only supports core UML diagramming features. 
-* **Violate Encapsulation for Testing:** To goal for the design is to support the highest possible level of encapsulation, and this implies the most restrictive access modifiers. When necessary, the 
-classes in the `test` source folders can use reflection to get around accessibility restrictions.
+* **Violate Encapsulation for Testing:** To goal for the design is to support the highest possible level of encapsulation, and this implies the most restrictive access modifiers. When it is necessary to weaken encapsulation for testing purposes, the annotations `@OnlyForTesting` or `@VisibleForTesting` should be used.
 * **No reflection:** To avoid fragile and hard-to-understand code, the project does not rely on any heavily-reflective framework, such as Javabeans. 
-* **No streaming:** The use of [streaming](https://docs.oracle.com/javase/8/docs/api/java/util/stream/package-summary.html) is explicitly avoided in the interface of classes. JetUML has few data-intensive operations, as diagrams typically have only a handful of elements. In this context, the downsides of streaming (harder to debug, problems with checked exceptions, dual-paradigm design) are deemed to outweigh the advantages (more compact code). When appropriate, use of streams provided by API classes can be used if limited to the scope of a method.
+* **No streaming:** The use of [streaming](https://docs.oracle.com/javase/8/docs/api/java/util/stream/package-summary.html) is explicitly avoided in the _interface_ of classes. JetUML has few data-intensive operations, as diagrams typically have only a handful of elements. In this context, the downsides of streaming (harder to debug, problems with checked exceptions, dual-paradigm design) are deemed to outweigh the advantages (more compact code). When appropriate, use of streams provided by API classes can be used if limited to the scope of a method.
 
 ## Functional View
 
