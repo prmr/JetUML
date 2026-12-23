@@ -50,7 +50,7 @@ import javafx.stage.Stage;
 /**
  * A window that presents the tip of the day (by calling show()).
  */
-public class TipDialog {
+public final class TipDialog {
 	private static final int WINDOW_PREF_WIDTH = 650;
 	private static final int WINDOW_PREF_HEIGHT = 450;
 	private static final int WINDOW_MIN_WIDTH = 650;

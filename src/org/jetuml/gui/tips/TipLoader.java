@@ -81,7 +81,7 @@ final class TipLoader {
 	/**
 	 * A tip that contains TipElement instances.
 	 */
-	public static final class Tip {
+	static final class Tip {
 		private final int aId;
 		private final String aTitle;
 		private final List<TipElement> aElements;
