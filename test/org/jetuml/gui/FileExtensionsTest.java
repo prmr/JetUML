@@ -18,7 +18,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see http://www.gnu.org/licenses.
  *******************************************************************************/
-package org.jetuml.application;
+package org.jetuml.gui;
 
 import static org.jetuml.testutils.CollectionAssertions.assertThat;
 import static org.jetuml.testutils.CollectionAssertions.hasNoNullElements;

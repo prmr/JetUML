@@ -18,7 +18,7 @@
  * You should have received a copy of the GNU General Public License along with
  * this program. If not, see http://www.gnu.org/licenses.
  *******************************************************************************/
-package org.jetuml.application;
+package org.jetuml.gui;
 
 import static java.util.Map.Entry.comparingByKey;
 import static java.util.stream.Collectors.toList;
@@ -38,7 +38,7 @@ import javafx.stage.FileChooser.ExtensionFilter;
  * A utility class to create and access diagram extension filters used by the
  * file chooser.
  */
-public final class FileExtensions {
+final class FileExtensions {
 
 	private static final String EXTENSION_JET = ".jet";
 

@@ -42,7 +42,7 @@ import javax.imageio.ImageIO;
 
 import org.jetuml.JetUML;
 import static org.jetuml.application.ApplicationResources.RESOURCES;
-import org.jetuml.application.FileExtensions;
+
 import org.jetuml.application.RecentFilesQueue;
 import org.jetuml.application.UserPreferences;
 import org.jetuml.application.UserPreferences.BooleanPreference;
