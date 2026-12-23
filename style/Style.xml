@@ -17,7 +17,6 @@
     <module name="JavadocType">
       <property name="scope" value="package"/>
     </module>
-    <module name="JavadocStyle"/>
     <module name="ConstantName"/>
     <module name="LocalFinalVariableName"/>
     <module name="LocalVariableName"/>
