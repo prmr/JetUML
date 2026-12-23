@@ -31,6 +31,6 @@ import java.lang.annotation.Target;
  * Singleton design pattern.
  */
 @Target(ElementType.TYPE)
-@Retention(RetentionPolicy.SOURCE)
+@Retention(RetentionPolicy.CLASS)
 public @interface Singleton
 {}
